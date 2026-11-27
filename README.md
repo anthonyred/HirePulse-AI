@@ -9,6 +9,14 @@
 
 ---
 
+## 🧭 Portfolio: Planned Career Intelligence Platform
+
+I’m planning a broader local-first system around career materials, job tracking, evidence-backed knowledge, and HR practice. The architecture, safeguards, and roadmap are documented as a **planned project**; they are not claims that all of these components are already implemented.
+
+**[Read the architecture and staged delivery plan →](PORTFOLIO.md)**
+
+---
+
 ## 🏗️ System Architecture
 
 ```mermaid
